@@ -6,6 +6,7 @@ CLASS zcl_aib_service_reader_op DEFINITION PUBLIC INHERITING FROM zcl_aib_servic
     METHODS entity REDEFINITION.
     METHODS view REDEFINITION.
     METHODS view_entity REDEFINITION.
+    METHODS custom_entity REDEFINITION.
     METHODS annotations REDEFINITION.
 ENDCLASS.
 CLASS zcl_aib_service_reader_op IMPLEMENTATION.
@@ -23,6 +24,10 @@ CLASS zcl_aib_service_reader_op IMPLEMENTATION.
 
   METHOD view_entity.
     result = xco_cds=>view_entity( CONV #( name ) ).
+  ENDMETHOD.
+
+  METHOD custom_entity.
+    result = xco_cds=>custom_entity( CONV #( name ) ).
   ENDMETHOD.
 
   METHOD annotations.
