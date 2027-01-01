@@ -1,0 +1,12 @@
+{
+  "name": "ai-bridge-fiori-onprem",
+  "private": true,
+  "description": "Checks for the on-premise part of the maintenance app that run without an SAP system",
+  "scripts": {
+    "lint": "abaplint",
+    "test": "npm run lint"
+  },
+  "devDependencies": {
+    "@abaplint/cli": "2.120.156"
+  }
+}
